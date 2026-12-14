@@ -7,7 +7,7 @@ on:
 
 jobs:
   pytest-cpu:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, tetrazero]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
